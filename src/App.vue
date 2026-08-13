@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { RouterView } from 'vue-router'
 import AppNavbar from '@/components/layout/AppNavbar.vue'
+import FloatingActions from '@/components/ui/FloatingActions.vue'
 </script>
 
 <template>
@@ -9,6 +10,8 @@ import AppNavbar from '@/components/layout/AppNavbar.vue'
   <div class="page-content">
     <RouterView />
   </div>
+
+  <FloatingActions />
 </template>
 
 <style scoped>
