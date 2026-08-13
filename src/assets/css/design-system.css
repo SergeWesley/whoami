@@ -66,6 +66,10 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-touch-callout: none; /* Désactiver la preview au clic long sur les liens (iOS) */
+  -webkit-tap-highlight-color: transparent; /* Retirer l'effet de surbrillance grise au tap */
+  -webkit-user-select: none; /* Safari */
+  user-select: none; /* Désactiver la sélection de texte globale */
 }
 
 /* L'astuce ultime pour iOS Safari : empêcher le scroll sur le body... */
