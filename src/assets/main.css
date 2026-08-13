@@ -1,0 +1,7 @@
+@import './css/design-system.css';
+
+/* 
+  Ici, nous importons notre Design System qui contient 
+  toutes les variables et les styles globaux (reset, classes utilitaires).
+  Ce fichier est le point d'entrée CSS principal de l'application.
+*/
