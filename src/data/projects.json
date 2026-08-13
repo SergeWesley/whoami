@@ -22,13 +22,5 @@
     "image": "",
     "tags": ["Spring Boot", "Docker"],
     "link": "https://api.sergewesley.fr"
-  },
-  {
-    "id": 4,
-    "title": "ForgeUI",
-    "description": "",
-    "image": "",
-    "tags": ["React", "Vite"],
-    "link": "https://ui.sergewesley.fr"
   }
 ]

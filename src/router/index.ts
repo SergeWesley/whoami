@@ -11,8 +11,12 @@ const router = createRouter({
     {
       path: '/projects',
       name: 'projects',
-      // Lazy loading de la page projets pour optimiser les performances
       component: () => import('../views/ProjectsView.vue'),
+    },
+    {
+      path: '/about',
+      name: 'about',
+      component: () => import('../views/AboutView.vue'),
     },
   ],
 })
